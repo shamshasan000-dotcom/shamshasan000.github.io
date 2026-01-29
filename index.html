@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #fdf6e3;
+            padding: 80px 20px;
+        }
+        h1 {
+            font-size: 2.4rem;
+            color: #333;
+        }
+        h2 {
+            color: #555;
+        }
+        .btn {
+            margin-top: 25px;
+            padding: 12px 24px;
+            font-size: 1rem;
+            background: #ff6b81;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #ff4b69;
+        }
+        .end {
+            margin-top: 60px;
+            font-size: 1.2rem;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- START -->
+    <h1>Eaman jii sorry 🙏😭</h1>
+
+    <h2>Thoda sa sun lo na 🥺</h2>
+    <p id="message">Button dabao pls...</p>
+
+    <button class="btn" onclick="showMessage()">Click here 🤍</button>
+
+    <!-- END MESSAGE -->
+    <div class="end">
+        <p><strong>Eaman jii maaf kardo plss galti se galti ho gyi 🤧😭🛐</strong></p>
+    </div>
+
+    <script>
+        const messages = [
+            "Aap bohot special ho 🥹",
+            "Galti jaan ke nahi ki thi 😭",
+            "Dil se sorry bol raha hoon 🛐",
+            "Please naraz mat raho 🤍"
+        ];
+
+        function showMessage() {
+            const i = Math.floor(Math.random() * messages.length);
+            document.getElementById("message").innerText = messages[i];
+        }
+    </script>
+
+</body>
+</html>
